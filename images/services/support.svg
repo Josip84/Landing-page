@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Support icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#7c3aed"/>
+  <circle cx="32" cy="26" r="8" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M18 46c2-6 8-10 14-10s12 4 14 10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M13 31a19 19 0 0 1 38 0m-36 0v8m34-8v8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+</svg>

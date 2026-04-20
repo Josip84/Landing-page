@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Websteuerung icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#5a3e9e"/>
+  <rect x="12" y="14" width="40" height="26" rx="4" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M20 24h24M24 30h8" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 44v6m-8 0h16" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M45 28l3 3-3 3" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

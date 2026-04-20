@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Training icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#4a4e9f"/>
+  <path d="M12 25l20-10 20 10-20 10-20-10z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M20 29v8c0 4 24 4 24 0v-8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M52 26v11m0 0c0 3-4 3-4 0 0-2 2-4 4-4z" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

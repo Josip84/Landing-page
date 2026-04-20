@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Data recovery icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#2a628f"/>
+  <rect x="14" y="14" width="36" height="28" rx="5" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="23" cy="33" r="2.5" fill="#ffffff"/>
+  <circle cx="31" cy="33" r="2.5" fill="#ffffff"/>
+  <circle cx="39" cy="33" r="2.5" fill="#ffffff"/>
+  <path d="M32 18v12m0 0l-5-5m5 5 5-5" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 48h24" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+</svg>

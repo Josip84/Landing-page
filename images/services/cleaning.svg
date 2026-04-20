@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Cleaning service icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#d17a22"/>
+  <path d="M14 42h36l-4 8H18l-4-8z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M22 24l8-8m4 0 8 8m-12-8v22" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M20 32h24" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round"/>
+</svg>

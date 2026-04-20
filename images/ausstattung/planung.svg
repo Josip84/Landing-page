@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Planung icon">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#0f5c9c"/>
+  <rect x="14" y="12" width="36" height="40" rx="4" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <path d="M22 22h20M22 30h14M22 38h12" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M39 38l4 4 7-8" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
