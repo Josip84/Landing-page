@@ -56,7 +56,9 @@ function updateActiveUi(index) {
   });
 
   slideSections.forEach((section, idx) => {
-    section.setAttribute("aria-hidden", idx === index ? "false" : "true");
+    const isActive = idx === index;
+    section.setAttribute("aria-hidden", isActive ? "false" : "true");
+    section.classList.toggle("active-slide", isActive);
   });
 }
 
@@ -113,6 +115,7 @@ function goToSlide(targetIndex, options = {}) {
   }
 
   currentIndex = nextIndex;
+  window.scrollTo(0, 0);
   slides.style.transform = `translateX(-${currentIndex * 100}vw)`;
   updateActiveUi(currentIndex);
 
@@ -219,3 +222,150 @@ window.addEventListener("hashchange", () => {
 
 const initialIndex = getIndexFromHash(window.location.hash);
 goToSlide(initialIndex, { replaceHash: true, instant: true, focus: false });
+
+// --- Gallery Slideshow Logic ---
+const galleryImages = [
+  "images/liedanzeiger/Ansicht-2.jpeg",
+  "images/liedanzeiger/Kirchenraum_AnzeigeStart.jpg",
+  "images/liedanzeiger/Bedienung-1.jpeg",
+  "images/liedanzeiger/Bildschirmfoto-2024-04-01-um-19.54.34.png",
+  "images/liedanzeiger/D75_9059-scaled.jpg",
+  "images/liedanzeiger/DarstellunMitStrophen.jpeg",
+  "images/liedanzeiger/Einfach_Text.png",
+  "images/liedanzeiger/LAV4-3.png",
+  "images/liedanzeiger/MehrBild2.jpg",
+  "images/liedanzeiger/MehrBild3-1.jpg",
+  "images/liedanzeiger/MehrBild3.jpg",
+  "images/liedanzeiger/Text.png"
+];
+
+const homeGalleryMainImage = document.getElementById("homeGalleryMainImage");
+const homeGalleryThumbs = document.getElementById("homeGalleryThumbs");
+const homeGalleryPrev = document.getElementById("homeGalleryPrev");
+const homeGalleryNext = document.getElementById("homeGalleryNext");
+
+let currentGalleryIndex = 0;
+let galleryInterval;
+
+function updateGallery(index) {
+  currentGalleryIndex = index;
+  // Fade effect
+  homeGalleryMainImage.style.opacity = 0.5;
+  setTimeout(() => {
+    homeGalleryMainImage.src = galleryImages[currentGalleryIndex];
+    homeGalleryMainImage.style.opacity = 1;
+  }, 150);
+
+  // Update thumbs
+  if (homeGalleryThumbs) {
+    Array.from(homeGalleryThumbs.children).forEach((thumb, idx) => {
+      if (idx === currentGalleryIndex) {
+        thumb.classList.add("active");
+        
+        // Prevent layout shift: manually scroll container instead of native scrollIntoView
+        const containerCenter = homeGalleryThumbs.offsetWidth / 2;
+        const thumbCenter = thumb.offsetLeft + (thumb.offsetWidth / 2);
+        homeGalleryThumbs.scrollTo({
+          left: thumbCenter - containerCenter,
+          behavior: 'smooth'
+        });
+      } else {
+        thumb.classList.remove("active");
+      }
+    });
+  }
+}
+
+function nextGalleryImage() {
+  let nextIndex = (currentGalleryIndex + 1) % galleryImages.length;
+  updateGallery(nextIndex);
+}
+
+function prevGalleryImage() {
+  let prevIndex = (currentGalleryIndex - 1 + galleryImages.length) % galleryImages.length;
+  updateGallery(prevIndex);
+}
+
+function startGallerySlideshow() {
+  stopGallerySlideshow();
+  galleryInterval = setInterval(nextGalleryImage, 3500);
+}
+
+function stopGallerySlideshow() {
+  clearInterval(galleryInterval);
+}
+
+if (homeGalleryMainImage && homeGalleryThumbs) {
+  // Add class for scoping CSS
+  homeGalleryMainImage.classList.add("gallery-main");
+
+  // Create thumbnails
+  galleryImages.forEach((src, index) => {
+    const img = document.createElement("img");
+    img.src = src;
+    img.className = "gallery-thumb";
+    if (index === 0) img.classList.add("active");
+    img.loading = "lazy";
+    img.addEventListener("click", () => {
+      stopGallerySlideshow();
+      updateGallery(index);
+      startGallerySlideshow(); // Restart timer after click
+    });
+    homeGalleryThumbs.appendChild(img);
+  });
+
+  if (homeGalleryPrev) {
+    homeGalleryPrev.addEventListener("click", () => {
+      stopGallerySlideshow();
+      prevGalleryImage();
+      startGallerySlideshow();
+    });
+  }
+
+  if (homeGalleryNext) {
+    homeGalleryNext.addEventListener("click", () => {
+      stopGallerySlideshow();
+      nextGalleryImage();
+      startGallerySlideshow();
+    });
+  }
+
+  // Pause on hover
+  const homeGallery = document.getElementById("homeGallery");
+  if (homeGallery) {
+    homeGallery.addEventListener("mouseenter", stopGallerySlideshow);
+    homeGallery.addEventListener("mouseleave", startGallerySlideshow);
+    
+    // For touch devices
+    homeGallery.addEventListener("touchstart", stopGallerySlideshow, { passive: true });
+    homeGallery.addEventListener("touchend", startGallerySlideshow, { passive: true });
+  }
+
+  // Set initial image
+  homeGalleryMainImage.src = galleryImages[0];
+  
+  // Start slideshow
+  startGallerySlideshow();
+}
+
+// --- Home Detailed Toggle logic ---
+const toggleHomeDetails = document.getElementById("toggleHomeDetails");
+const homeDetailsContent = document.getElementById("homeDetailsContent");
+
+if (toggleHomeDetails && homeDetailsContent) {
+  toggleHomeDetails.addEventListener("click", () => {
+    const isCollapsed = homeDetailsContent.classList.contains("collapsed");
+    if (isCollapsed) {
+      homeDetailsContent.classList.remove("collapsed");
+      toggleHomeDetails.textContent = "Weniger lesen...";
+    } else {
+      homeDetailsContent.classList.add("collapsed");
+      toggleHomeDetails.textContent = "Mehr lesen...";
+      // Optional: scroll back to the toggle section when collapsing
+      toggleHomeDetails.closest('.home-details-toggle').scrollIntoView({ 
+        behavior: 'smooth', 
+        block: 'start' 
+      });
+    }
+  });
+}

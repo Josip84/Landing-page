@@ -1,17 +1,21 @@
 <!doctype html>
 <html lang="de">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>iT Fritzel homepage</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow-sm">
     <div class="container-fluid px-4">
       <a class="navbar-brand fw-bold" href="#">iT Fritzel</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
@@ -36,23 +40,19 @@
             <article class="home-copy">
               <p class="home-kicker">Digitale Lösung für Kirchen und Versammlungsräume</p>
               <h1 class="slide-title" tabindex="-1">Liednummern Anzeige, Text und Bild auf jedem Bildschirm</h1>
-              <p class="home-lead">Steuern Sie Ihre Anzeige bequem per Smartphone oder Tablet. Klare Darstellung, flexible Inhalte und geringer Installationsaufwand ohne neue Datenkabel.</p>
+              <p class="home-lead">Steuern Sie Ihre Anzeige bequem per Smartphone oder Tablet. Klare Darstellung,
+                flexible Inhalte und geringer Installationsaufwand ohne neue Datenkabel.</p>
               <div class="home-cta">
-                <a class="btn btn-primary btn-sm px-4" href="https://www.liedanzeige.at" target="_blank" rel="noopener">Liedanzeige testen</a>
-                <a class="btn btn-outline-primary btn-sm px-4" href="https://www.youtube.com/watch?v=--vvjuous-U" target="_blank" rel="noopener">Video ansehen</a>
+                <a class="btn btn-primary btn-sm px-4" href="https://www.liedanzeige.at" target="_blank"
+                  rel="noopener">Liedanzeige testen</a>
+                <a class="btn btn-outline-primary btn-sm px-4" href="https://www.youtube.com/watch?v=--vvjuous-U"
+                  target="_blank" rel="noopener">Video ansehen</a>
               </div>
               <ul class="home-points">
                 <li>Funkübertragung statt aufwendiger Kabelverlegung</li>
                 <li>Mehrzeilige Anzeige von Liednummern, Texten und Bildern</li>
                 <li>Einfache Bedienung für Teams ohne Technikstress</li>
               </ul>
-            </article>
-            <article class="home-visual">
-              <img src="https://www.it-fritzel.at/wp-content/uploads/Ansicht-2.jpeg" alt="Liednummern Anzeige in Kirche" loading="lazy">
-              <div class="home-visual-badge">
-                <span class="home-badge-label">Praxisvorteil</span>
-                <strong>Wartungsarm und sofort einsatzbereit</strong>
-              </div>
             </article>
           </div>
 
@@ -72,7 +72,6 @@
           </div>
 
           <div class="home-bottom">
-            </article>
             <article class="home-panel">
               <h3>Geeignet für</h3>
               <div class="home-tags">
@@ -85,15 +84,105 @@
             <article class="home-panel">
               <h3>Unverbindliche Demo anfragen</h3>
               <p>Wir zeigen Ihnen eine passende Lösung für Ihre Umgebung und Anforderungen.</p>
-              <p class="home-contact-line mb-0">iT-Fritzel | 0664 791 28 02 | <a href="mailto:office@it-fritzel.at">office@it-fritzel.at</a></p>
+              <p class="home-contact-line mb-0">iT-Fritzel | 0664 791 28 02 | <a
+                  href="mailto:office@it-fritzel.at">office@it-fritzel.at</a></p>
             </article>
           </div>
+
+          <article class="home-visual mt-4">
+            <div class="home-gallery" id="homeGallery" aria-label="Liedanzeiger Galerie">
+              <div class="home-gallery-stage">
+                <img id="homeGalleryMainImage" src="images/liedanzeiger/Ansicht-2.jpeg" alt="Liedanzeiger Ansicht"
+                  loading="lazy">
+                <button class="home-gallery-nav prev" id="homeGalleryPrev" type="button"
+                  aria-label="Vorheriges Bild">&#10094;</button>
+                <button class="home-gallery-nav next" id="homeGalleryNext" type="button"
+                  aria-label="Nächstes Bild">&#10095;</button>
+              </div>
+              <div class="home-gallery-thumbs" id="homeGalleryThumbs" aria-label="Galerie Vorschaubilder"></div>
+            </div>
+            <div class="home-visual-badge">
+              <span class="home-badge-label">Praxisvorteil</span>
+              <strong>Wartungsarm und sofort einsatzbereit</strong>
+            </div>
+          </article>
+
+          <article class="home-details-toggle mt-5 mb-4">
+            <h3 class="mb-3">Vielseitige Einsatzmöglichkeiten</h3>
+            <p>Den Einsatzmöglichkeiten unseres Systems sind nahezu keine Grenzen gesetzt. Ob in Kirchen, Versammlungsräumen oder im öffentlichen Raum – die digitale Anzeige ist flexibel anpassbar.</p>
+            
+            <div class="home-details-content collapsed" id="homeDetailsContent">
+              <div class="home-details-inner">
+                <p><strong>Die Highlights im Überblick:</strong></p>
+                <ul class="home-points-lite">
+                  <li>Anzeige von Liedern, Strophen, Texten, sowie Ankündigungen (Pfarrfest, Pfarrkaffee, etc.).</li>
+                  <li>Fotos und Bilder (z.B. Totenwache) können mithilfe unseres Systems angezeigt werden.</li>
+                  <li>Einfache drahtlose Steuerung: Bedienung über Tablet oder Smartphone, mit Vorprogrammierung des gesamten Gottesdienstes.</li>
+                  <li>Darstellung von Pluszeichen für Strophenauswahl (z.B. 1+3+9).</li>
+                  <li>Buchauswahl mittels zwei einstellbaren Farben der Liednummern.</li>
+                  <li>Integration in sakrale Räume: Gut lesbar, unauffällig und mit minimalem Installationsaufwand.</li>
+                </ul>
+          
+                <h3 class="mt-4 mb-3">Individuelle & maßgeschneiderte Lösungen</h3>
+                <p>Uns ist wichtig, für Sie eine individuelle Lösung zu finden:</p>
+                <ul class="home-points-lite">
+                  <li>Anpassbare Anzahl von Stellen, Zeilen und Spalten je nach Anforderung.</li>
+                  <li>Flexible Farbdarstellung für Hinter- und Vordergrund (auch für weiße Monitore, Beamer oder Fernseher).</li>
+                  <li>Hohe Ablesbarkeit aus bis zu 100 Metern Entfernung, auch bei seitlichem Winkel.</li>
+                  <li>Digitales Design, das klassische Liedanzeigen imitiert, aber modern gesteuert wird.</li>
+                  <li>Nutzung vorhandener Hardware (Bildschirme/Projektoren) für maximale Kosteneffizienz.</li>
+                  <li>Mehrsprachig (Deutsch, Englisch, Italienisch) einstellbar.</li>
+                </ul>
+          
+                <h3 class="mt-4 mb-3">Weitere Vorteile</h3>
+                <ul class="home-points-lite">
+                  <li>Geringer Installationsaufwand: Nur Wandhalterung und 230V Steckdosen nötig – keine neuen Datenkabel.</li>
+                  <li>Wartungsfrei & Sicher: Keine Software-Updates oder Internetverbindung zwingend notwendig.</li>
+                  <li>Standard-Hardware: Nutzung von herkömmlichen Fernsehgeräten über VESA-Halterungen möglich.</li>
+                </ul>
+          
+                <p class="mt-4"><strong>Vielseitig einsetzbar:</strong> Für Kirchen, Warteräume, Sportplätze oder Bushaltestellen.</p>
+          
+                <h3 class="mt-4 mb-3">Referenzen</h3>
+                <p>In folgenden Pfarren und Einrichtungen durften wir unser System bereits installieren:</p>
+                <ul class="reference-list">
+                  <li>Pfarre Nestelbach</li>
+                  <li>Pfarre Leonhard/G</li>
+                  <li>Pfarre Unterfrauenhaid</li>
+                  <li>Pfarre Breitenlee</li>
+                  <li>Pfarre Leopoldau</li>
+                  <li>Pfarre Mühlbach</li>
+                  <li>Pfarre Ollersdorf</li>
+                  <li>Pfarre Kumberg</li>
+                  <li>Pfarre Eggersdorf</li>
+                  <li>Pfarre St.Ulrich/Goding</li>
+                  <li>Pfarre Parsch</li>
+                  <li>Pfarre Margarethen am Moos</li>
+                  <li>Pfarre Glaubendorf</li>
+                  <li>Pfarre Lanzenkirchen</li>
+                  <li>Pfarre St. Reit im Winkel</li>
+                  <li>Pfarre St. Benno</li>
+                  <li>MilKommdo Kärnten</li>
+                  <li>Pfarre Simbach</li>
+                  <li>Pfarre St. Peter</li>
+                  <li>Pfarre Graben</li>
+                  <li>Pfarre Mannersdorf</li>
+                  <li>St. Peter/W</li>
+                  <li>KarmeliterKirche Leopoldstadt</li>
+                  <li>Sowie weitere in Deutschland und der Schweiz.</li>
+                </ul>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-sm mt-2 px-4" id="toggleHomeDetails" type="button">
+              Mehr lesen...
+            </button>
+          </article>
         </div>
       </section>
       <section class="slide" id="about">
         <div class="about-content">
           <h1 class="slide-title" tabindex="-1">EDV Ausstattung</h1>
-          <p>Drei zentrale Themen fur eine zukunftssichere IT-Struktur.</p>
+          <p>Drei zentrale Themen für eine zukunftssichere IT-Struktur.</p>
           <div class="about-grid mt-4">
             <article class="about-box">
               <div class="about-head">
@@ -101,7 +190,8 @@
                 <h3>Planung</h3>
               </div>
               <ul class="about-list">
-                <li>Planung und Angebotslegung für maßgeschneiderte Lösungen der IT-Struktur (welche Hard- und Software wird benötigt)</li>
+                <li>Planung und Angebotslegung für maßgeschneiderte Lösungen der IT-Struktur (welche Hard- und Software
+                  wird benötigt)</li>
                 <li>Erhebung des Ist-Zustandes</li>
                 <li>Erhebung des Soll-Zustandes (Arbeitsstationen, Drucker, Fax, Server, NAS)</li>
                 <li>Gebäudeverkabelung</li>
@@ -114,107 +204,158 @@
 
             <article class="about-box">
               <div class="about-head">
-                <img class="about-logo" src="images/ausstattung/nachhaltigkeit.svg" alt="Icon Nachhaltigkeit" width="44" height="44">
+                <img class="about-logo" src="images/ausstattung/nachhaltigkeit.svg" alt="Icon Nachhaltigkeit" width="44"
+                  height="44">
                 <h3>Nachhaltigkeit</h3>
               </div>
-              <p>Viele ältere Computer werden einfach entsorgt, weil sie zu langsam sind. Häufig liegt das Problem jedoch nicht am Gerät selbst, sondern am Betriebssystem. Es ist veraltet, fehlerhaft oder überfordert die vorhandene Hardware.</p>
-              <p>Statt ein neues, teures Gerät zu kaufen, lohnt sich oft ein genauer Blick auf das Betriebssystem. Für viele Kunden kann der alte Rechner mithilfe neuer Software weiterhin gute Dienste erweisen, oft sogar schneller, leiser und energiesparender als zuvor.</p>
-              <p>Ältere Rechner, ob Laptop oder Stand-PC, verfügen mit passendem Betriebssystem oft über genug Leistung, um mit aktuellen PCs mitzuhalten. Linux als alternatives Betriebssystem ist open source, frei zugänglich und kostenlos. Für nahezu jeden Nutzer, jeden Anwendungsbereich und jede Hardware gibt es geeignete Linux-Distributionen.</p>
-              <p>Viele Linux-Distributionen ähneln herkömmlichen Systemen wie Windows und erleichtern dadurch den Umstieg. Nach kurzer Einschulung und Eingewöhnungszeit finden sich neue Nutzer oft sogar leichter zurecht.</p>
-              <p class="mb-0">Uns ist wichtig, für jeden Kunden die beste Lösung zu finden. Abhängig von Alter und Leistungsfähigkeit der Hardware schnüren wir für Sie das passende Software-Paket, damit auch ältere Rechner zuverlässig, leise, sparsam und schnell arbeiten.</p>
+              <p>Viele ältere Computer werden einfach entsorgt, weil sie zu langsam sind. Häufig liegt das Problem
+                jedoch nicht am Gerät selbst, sondern am Betriebssystem. Es ist veraltet, fehlerhaft oder überfordert
+                die vorhandene Hardware.</p>
+              <p>Statt ein neues, teures Gerät zu kaufen, lohnt sich oft ein genauer Blick auf das Betriebssystem. Für
+                viele Kunden kann der alte Rechner mithilfe neuer Software weiterhin gute Dienste erweisen, oft sogar
+                schneller, leiser und energiesparender als zuvor.</p>
+              <p>Ältere Rechner, ob Laptop oder Stand-PC, verfügen mit passendem Betriebssystem oft über genug Leistung,
+                um mit aktuellen PCs mitzuhalten. Linux als alternatives Betriebssystem ist open source, frei zugänglich
+                und kostenlos. Für nahezu jeden Nutzer, jeden Anwendungsbereich und jede Hardware gibt es geeignete
+                Linux-Distributionen.</p>
+              <p>Viele Linux-Distributionen ähneln herkömmlichen Systemen wie Windows und erleichtern dadurch den
+                Umstieg. Nach kurzer Einschulung und Eingewöhnungszeit finden sich neue Nutzer oft sogar leichter
+                zurecht.</p>
+              <p class="mb-0">Uns ist wichtig, für jeden Kunden die beste Lösung zu finden. Abhängig von Alter und
+                Leistungsfähigkeit der Hardware schnüren wir für Sie das passende Software-Paket, damit auch ältere
+                Rechner zuverlässig, leise, sparsam und schnell arbeiten.</p>
             </article>
 
             <article class="about-box">
               <div class="about-head">
-                <img class="about-logo" src="images/ausstattung/websteuerung.svg" alt="Icon Websteuerungen" width="44" height="44">
+                <img class="about-logo" src="images/ausstattung/websteuerung.svg" alt="Icon Websteuerungen" width="44"
+                  height="44">
                 <h3>Websteuerungen</h3>
               </div>
-              <p>Heute ist es mit relativ einfachen Mitteln möglich, Heizungen, Alarmanlagen, Garagentore und weitere Systeme über eine Weboberfläche zu steuern - auch direkt über aktuelle Mobiltelefone und Tablet-PCs.</p>
+              <p>Heute ist es mit relativ einfachen Mitteln möglich, Heizungen, Alarmanlagen, Garagentore und weitere
+                Systeme über eine Weboberfläche zu steuern - auch direkt über aktuelle Mobiltelefone und Tablet-PCs.</p>
               <p>Zusätzlich sind Automatisierungen wie minütlich, stündlich oder täglich ohne weiteres umsetzbar.</p>
               <p class="mb-0">Die Erweiterung ist mannigfaltig.</p>
             </article>
           </div>
+
         </div>
       </section>
       <section class="slide" id="services">
         <div class="services-content">
           <h1 class="slide-title" tabindex="-1">Aufgabenbereiche</h1>
-          <p>Unsere 7 Servicebereiche im Überblick - professionell, schnell und nachhaltig.</p>
+          <p>Unsere 8 Servicebereiche im Überblick - professionell, schnell und nachhaltig.</p>
           <div class="container-fluid mt-4 px-0">
             <div class="row g-3">
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/computer-repair.svg" alt="Logo Computer-Konfiguration und Reparatur" width="44" height="44">
+                    <img class="service-logo" src="images/services/computer-repair.svg"
+                      alt="Logo Computer-Konfiguration und Reparatur" width="44" height="44">
                     <h3>Computer-Konfiguration und Reparatur</h3>
                   </div>
-                  <p>Am Beginn der Planung eines Servers für den Firmeneinsatz oder den privaten Bereich führen wir eine Bedarfsanalyse durch. Dabei geht es nicht nur um die reine Rechenleistung, auch das Umfeld und der jeweilige Nutzer werden miteinbezogen.</p>
-                  <p>So können wir Ihnen sowohl eine Minimal- als auch eine Maximalvariante anbieten. Haben Sie sich für eine Version entschieden, wird Ihr System mit stabiler Hardware geplant, gebaut und im letzten Schritt in das Netzwerk eingebunden.</p>
-                  <p>Weitere Schwerpunkte sind die Wartung, Reparatur und Servicierung von Computern, Notebooks und EDV-Anlagen für Privatkunden und Unternehmen. Durch eine kostengünstige und schnelle Reparatur oder die Installation alternativer Software können Computer ökonomisch sinnvoll und nachhaltig weiterhin ihren Dienst verrichten.</p>
+                  <p>Am Beginn der Planung eines Servers für den Firmeneinsatz oder den privaten Bereich führen wir eine
+                    Bedarfsanalyse durch. Dabei geht es nicht nur um die reine Rechenleistung, auch das Umfeld und der
+                    jeweilige Nutzer werden miteinbezogen.</p>
+                  <p>So können wir Ihnen sowohl eine Minimal- als auch eine Maximalvariante anbieten. Haben Sie sich für
+                    eine Version entschieden, wird Ihr System mit stabiler Hardware geplant, gebaut und im letzten
+                    Schritt in das Netzwerk eingebunden.</p>
+                  <p>Weitere Schwerpunkte sind die Wartung, Reparatur und Servicierung von Computern, Notebooks und
+                    EDV-Anlagen für Privatkunden und Unternehmen. Durch eine kostengünstige und schnelle Reparatur oder
+                    die Installation alternativer Software können Computer ökonomisch sinnvoll und nachhaltig weiterhin
+                    ihren Dienst verrichten.</p>
                   <p>Gerne stellen wir für die Überbrückung ein Leihgerät zur Verfügung.</p>
                 </article>
               </div>
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/cash-register.svg" alt="Logo Registrierkassenpflicht" width="44" height="44">
+                    <img class="service-logo" src="images/services/cash-register.svg" alt="Logo Registrierkassenpflicht"
+                      width="44" height="44">
                     <h3>Registrierkassenpflicht</h3>
                   </div>
-                  <p>Ab 1. Jänner 2016 ist jedes Unternehmen verpflichtet, jede einzelne Bareinnahme einzeln aufzuzeichnen. Dafür muss bis auf wenige Ausnahmen eine Registrierkasse verwendet werden. Jedem Kunden muss für dessen Einkauf ein Beleg ausgehändigt werden.</p>
-                  <p>Alle Steuerpflichtigen müssen eine Registrierkasse zur Aufzeichnung ihrer Bareinnahmen verwenden, wenn ihr Umsatz bestimmte Grenzen überschreitet: € 15.000 Jahresumsatz und Barumsätze von mehr als € 7.500 pro Jahr.</p>
-                  <p>Jeder Betrieb ist verpflichtet, bei Barzahlung einen Beleg zu erstellen und diesen dem Käufer jedenfalls auszuhändigen. Auch Zahlungen mit Kreditkarte oder Bankomatkarte gelten als Barzahlung.</p>
+                  <p>Ab 1. Jänner 2016 ist jedes Unternehmen verpflichtet, jede einzelne Bareinnahme einzeln
+                    aufzuzeichnen. Dafür muss bis auf wenige Ausnahmen eine Registrierkasse verwendet werden. Jedem
+                    Kunden muss für dessen Einkauf ein Beleg ausgehändigt werden.</p>
+                  <p>Alle Steuerpflichtigen müssen eine Registrierkasse zur Aufzeichnung ihrer Bareinnahmen verwenden,
+                    wenn ihr Umsatz bestimmte Grenzen überschreitet: € 15.000 Jahresumsatz und Barumsätze von mehr als €
+                    7.500 pro Jahr.</p>
+                  <p>Jeder Betrieb ist verpflichtet, bei Barzahlung einen Beleg zu erstellen und diesen dem Käufer
+                    jedenfalls auszuhändigen. Auch Zahlungen mit Kreditkarte oder Bankomatkarte gelten als Barzahlung.
+                  </p>
                   <p>Wir und unsere Partner begleiten Sie gerne bei der Umsetzung.</p>
                 </article>
               </div>
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/data-recovery.svg" alt="Logo Datenrettung" width="44" height="44">
+                    <img class="service-logo" src="images/services/data-recovery.svg" alt="Logo Datenrettung" width="44"
+                      height="44">
                     <h3>Datenrettung</h3>
                   </div>
-                  <p>Fotos, Texte und Filme speichern wir auf unterschiedlichsten Datenträgern. Egal ob Festplatte oder USB-Stick: Durch physikalische oder chemische Einwirkung können gespeicherte Daten plötzlich nicht mehr verändert, abgerufen oder sogar unbrauchbar werden.</p>
-                  <p>Nicht nur externe Einflüsse können eine Ursache für Datenverlust sein. Häufig löschen Nutzer selbst versehentlich Daten, und auch eine nicht sorgfältig vorbereitete Neuinstallation des Betriebssystems kann zu Datenverlust führen.</p>
-                  <p>Generell empfehlen wir, wichtige Daten regelmäßig und mehrfach zu sichern. So kann die Gefahr eines plötzlichen Datenverlusts minimiert werden.</p>
-                  <p>Bitte verfallen Sie nicht in Panik und unternehmen Sie keine selbstständigen Reparaturversuche - diese können oft mehr zerstören als reparieren. Wird versehentlich etwas gelöscht, bestehen häufig gute Chancen, dass ein Teil oder sogar alle Daten wiederhergestellt werden können.</p>
+                  <p>Fotos, Texte und Filme speichern wir auf unterschiedlichsten Datenträgern. Egal ob Festplatte oder
+                    USB-Stick: Durch physikalische oder chemische Einwirkung können gespeicherte Daten plötzlich nicht
+                    mehr verändert, abgerufen oder sogar unbrauchbar werden.</p>
+                  <p>Nicht nur externe Einflüsse können eine Ursache für Datenverlust sein. Häufig löschen Nutzer selbst
+                    versehentlich Daten, und auch eine nicht sorgfältig vorbereitete Neuinstallation des Betriebssystems
+                    kann zu Datenverlust führen.</p>
+                  <p>Generell empfehlen wir, wichtige Daten regelmäßig und mehrfach zu sichern. So kann die Gefahr eines
+                    plötzlichen Datenverlusts minimiert werden.</p>
+                  <p>Bitte verfallen Sie nicht in Panik und unternehmen Sie keine selbstständigen Reparaturversuche -
+                    diese können oft mehr zerstören als reparieren. Wird versehentlich etwas gelöscht, bestehen häufig
+                    gute Chancen, dass ein Teil oder sogar alle Daten wiederhergestellt werden können.</p>
                   <p>Kontaktieren Sie uns einfach - wir unterstützen Sie gerne.</p>
                 </article>
               </div>
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/training.svg" alt="Logo Schulungen" width="44" height="44">
+                    <img class="service-logo" src="images/services/training.svg" alt="Logo Schulungen" width="44"
+                      height="44">
                     <h3>Schulungen</h3>
                   </div>
                   <p>Schulung vor Ort (im eigenen Zuhause):</p>
                   <ul class="service-list">
-                    <li>Senioren internetfit (Berührungsängste abbauen, Sicherheit im Internet, worauf muss ich achten?)</li>
+                    <li>Senioren internetfit (Berührungsängste abbauen, Sicherheit im Internet, worauf muss ich achten?)
+                    </li>
                     <li>Kostengünstig mit vielen freien Programmen</li>
                     <li>Einschulung in alternative, sichere Betriebssysteme</li>
                     <li>Smartphone- und Android-Einführungen</li>
                     <li>Tablet und Windows</li>
-                    <li>Sicherer Umgang im Internet bei Banküberweisungen, E-Mail-Kontakten, Behördenkorrespondenz und Facebook</li>
+                    <li>Sicherer Umgang im Internet bei Banküberweisungen, E-Mail-Kontakten, Behördenkorrespondenz und
+                      Facebook</li>
                   </ul>
                 </article>
               </div>
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/cleaning.svg" alt="Logo Reinigungs-Service für Ihren PC/Laptop" width="44" height="44">
+                    <img class="service-logo" src="images/services/cleaning.svg"
+                      alt="Logo Reinigungs-Service für Ihren PC/Laptop" width="44" height="44">
                     <h3>Reinigungs-Service für Ihren PC/Laptop</h3>
                   </div>
-                  <p>Staub ist die Hauptursache für temperaturbedingte Probleme des Rechners/Laptops. Der sogenannte Hausstaub besteht aus Gesteinskörnchen, Lebensmittelresten, Hautbestandteilen, Abriebmaterialien sowie Pilzsporen und Bakterien. Diese Substanzen setzen sich mit der Zeit in den feinen Kühlrippen fest und verhindern die notwendige Luftzirkulation.</p>
-                  <p>Ebenso unterliegt die Wärmeleitpaste zwischen Prozessor und Kühler einer natürlichen Alterung und leitet die Wärme dann nicht mehr effizient ab.</p>
-                  <p>Das führt dazu, dass Ihr Rechner/Laptop schnell warm und laut wird und Leistungs- sowie Performance-Einbußen auftreten können.</p>
-                  <p>Wir bieten eine Generalüberholung Ihres Rechners/Laptops an: Innenreinigung des Geräts und Austausch der Wärmeleitpaste. Zusätzlich beraten wir Sie gerne zu Leistungs- und Performance-Verbesserungen.</p>
+                  <p>Staub ist die Hauptursache für temperaturbedingte Probleme des Rechners/Laptops. Der sogenannte
+                    Hausstaub besteht aus Gesteinskörnchen, Lebensmittelresten, Hautbestandteilen, Abriebmaterialien
+                    sowie Pilzsporen und Bakterien. Diese Substanzen setzen sich mit der Zeit in den feinen Kühlrippen
+                    fest und verhindern die notwendige Luftzirkulation.</p>
+                  <p>Ebenso unterliegt die Wärmeleitpaste zwischen Prozessor und Kühler einer natürlichen Alterung und
+                    leitet die Wärme dann nicht mehr effizient ab.</p>
+                  <p>Das führt dazu, dass Ihr Rechner/Laptop schnell warm und laut wird und Leistungs- sowie
+                    Performance-Einbußen auftreten können.</p>
+                  <p>Wir bieten eine Generalüberholung Ihres Rechners/Laptops an: Innenreinigung des Geräts und
+                    Austausch der Wärmeleitpaste. Zusätzlich beraten wir Sie gerne zu Leistungs- und
+                    Performance-Verbesserungen.</p>
                 </article>
               </div>
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/remote-support.svg" alt="Logo Fernwartung" width="44" height="44">
+                    <img class="service-logo" src="images/services/remote-support.svg" alt="Logo Fernwartung" width="44"
+                      height="44">
                     <h3>Fernwartung</h3>
                   </div>
-                  <p>Fernwartung ermöglicht es uns, bei Problemen extern auf Ihren Rechner zuzugreifen. Für Sie bietet das viele Vorteile:</p>
+                  <p>Fernwartung ermöglicht es uns, bei Problemen extern auf Ihren Rechner zuzugreifen. Für Sie bietet
+                    das viele Vorteile:</p>
                   <ul class="service-list">
                     <li>Einsparmöglichkeit durch Entfall der Anfahrtskosten</li>
                     <li>Bessere Ressourcennutzung</li>
@@ -228,18 +369,55 @@
                     <li>Software-Support</li>
                     <li>Schulungen</li>
                   </ul>
-                  <p>Mit der Fernwartung wird uns die Fehlerbehebung Ihres PC, Laptop oder Servers über eine Internetverbindung schnell und problemlos ermöglicht. Die Tätigkeiten können am Bildschirm mitverfolgt sowie jederzeit von Ihnen abgebrochen werden. Der Zugriff ist nur mit Ihrer Zustimmung möglich.</p>
+                  <p>Mit der Fernwartung wird uns die Fehlerbehebung Ihres PC, Laptop oder Servers über eine
+                    Internetverbindung schnell und problemlos ermöglicht. Die Tätigkeiten können am Bildschirm
+                    mitverfolgt sowie jederzeit von Ihnen abgebrochen werden. Der Zugriff ist nur mit Ihrer Zustimmung
+                    möglich.</p>
                 </article>
               </div>
               <div class="col-12 col-md-6 col-xl-4">
                 <article class="service-box">
                   <div class="service-head">
-                    <img class="service-logo" src="images/services/support.svg" alt="Logo Unterstützung und Support" width="44" height="44">
+                    <img class="service-logo" src="images/services/support.svg" alt="Logo Unterstützung und Support"
+                      width="44" height="44">
                     <h3>Unterstützung &amp; Support</h3>
                   </div>
-                  <p>Wichtig ist auch das Thema Support: Wer sich die Konfiguration der eigenen Systeme nicht zutraut, sollte auf professionelle Spezialisten zurückgreifen. Das bieten wir besonders für Unternehmen an, die keine eigene IT-Abteilung besitzen.</p>
-                  <p>Gerade für Unternehmen lohnt es sich oft, einen Support-Vertrag abzuschließen. Wir unterstützen bei Installation und Konfiguration von Betriebssystemen wie Windows oder Apple sowie verschiedenster Linux-Distributionen, bei Software, Virenscanner und der Einrichtung von Tablet-PCs und Smartphones (Synchronisation von Kalender, Mails usw.).</p>
-                  <p>Denn dann stehen bei IT-Problemen jederzeit kompetente Ansprechpartner zur Verfügung, die bei Hard- und Software- oder Netzwerk-Problemen schnell weiterhelfen.</p>
+                  <p>Wichtig ist auch das Thema Support: Wer sich die Konfiguration der eigenen Systeme nicht zutraut,
+                    sollte auf professionelle Spezialisten zurückgreifen. Das bieten wir besonders für Unternehmen an,
+                    die keine eigene IT-Abteilung besitzen.</p>
+                  <p>Gerade für Unternehmen lohnt es sich oft, einen Support-Vertrag abzuschließen. Wir unterstützen bei
+                    Installation und Konfiguration von Betriebssystemen wie Windows oder Apple sowie verschiedenster
+                    Linux-Distributionen, bei Software, Virenscanner und der Einrichtung von Tablet-PCs und Smartphones
+                    (Synchronisation von Kalender, Mails usw.).</p>
+                  <p>Denn dann stehen bei IT-Problemen jederzeit kompetente Ansprechpartner zur Verfügung, die bei Hard-
+                    und Software- oder Netzwerk-Problemen schnell weiterhelfen.</p>
+                </article>
+              </div>
+              <div class="col-12 col-md-6 col-xl-4">
+                <article class="service-box">
+                  <div class="service-head">
+                    <img class="service-logo" src="images/ausstattung/sicherheit.svg" alt="Icon Sicherheit" width="44"
+                      height="44">
+                    <h3>Unterstützung &amp; Support</h3>
+                  </div>
+                  <p>Ein Unternehmen zu führen und den Betrieb am Laufen zu halten beansprucht sehr viel Zeit und
+                    Energie. Umso wichtiger ist die IT-Sicherheit. Die Gewährleistung von Netzwerk- und Daten Sicherheit
+                    ist vor allem für Unternehmen eine große Herausforderung.</p>
+                  <p>Um nur einige Begriffe zu nennen:</p>
+                  <ul class="service-list">
+                    <li><strong>Virenschutz:</strong> Bei dem Thema Virenschutz erfreuen sich Methoden wie Phishing (den
+                      Nutzer auf gefährliche Webseiten zu locken) leider trauriger Beliebtheit, neben Spam, Trojanern,
+                      Viren, Würmern etc.. Diese Flut an digitalen Plagegeistern wird nicht weniger. Umso wichtiger ist
+                      es, den Virenschutz stets aktuell zu halten, oder auf alternative Betriebssysteme (Linux)
+                      umzusteigen.</li>
+                    <li><strong>Firewall:</strong> Eine Firewall ist wie ein Grenzübergang. Sie überwacht den
+                      Datenverkehr im Netzwerk und lässt aufgrund vordefinierter Regeln vermeintlich gefährliche
+                      Datenpakete nicht passieren. Die Funktion einer Firewall besteht nicht nur darin, Angriffe zu
+                      erkennen, sondern ausschließlich durch Regeln die Netzwerkkommunikation untereinander und ins
+                      öffentliche Netz umzusetzen.</li>
+                  </ul>
+                  <p>So gibt es dennoch sichere Möglichkeiten auch das Firmennetzwerk außerhalb zu nutzen wie z.b VPN:
+                  </p>
                 </article>
               </div>
             </div>
@@ -249,10 +427,12 @@
       <section class="slide" id="contact">
         <div class="contact-content">
           <h1 class="slide-title" tabindex="-1">Kontakt</h1>
-          <p>Ihre angegebenen Daten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen sechs Monate bei uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
+          <p>Ihre angegebenen Daten zwecks Bearbeitung der Anfrage und für den Fall von Anschlussfragen sechs Monate bei
+            uns gespeichert. Diese Daten geben wir nicht ohne Ihre Einwilligung weiter.</p>
           <div class="contact-grid mt-4">
             <article class="contact-card">
-              <img class="contact-photo" src="https://www.it-fritzel.at/wp-content/uploads/chef_1.jpg" alt="Gerhard Fritzel" loading="lazy">
+              <img class="contact-photo" src="https://www.it-fritzel.at/wp-content/uploads/chef_1.jpg"
+                alt="Gerhard Fritzel" loading="lazy">
               <h3>Gerhard Fritzel</h3>
               <p>Hirtenfeld 46<br>8302 Nestelbach b. Graz</p>
               <ul class="contact-list">
@@ -343,8 +523,28 @@
     <div class="dot-nav" id="dotNav" aria-label="Section navigation"></div>
   </main>
 
+  <footer class="app-footer">
+    <div class="container-fluid d-flex justify-content-center gap-4 py-2">
+      <a href="https://facebook.com" target="_blank" rel="noopener" class="footer-link d-flex align-items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.312h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+        </svg>
+        <span class="d-none d-sm-inline">Facebook</span>
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-link d-flex align-items-center gap-2">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+          <path
+            d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+        </svg>
+        <span class="d-none d-sm-inline">LinkedIn</span>
+      </a>
+      <a href="datenschutz.html" class="footer-link">Datenschutz</a>
+    </div>
+  </footer>
+
   <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="js/main.js"></script>
 </body>
-</html>
 
+</html>
